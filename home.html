@@ -1,0 +1,1505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetShop</title>
+     <link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <style>
+        body{
+            background-color: #53D3E4;
+            font-family: 'Poppins';
+        }
+        .pets{
+            display:flex;
+            flex-direction: row;
+            justify-content: space-between;
+            position: relative;
+        }
+        .navbar{
+            display:flex;
+           
+            flex-direction:row;
+            background-color: #15757B;
+            justify-content: space-between;
+            padding: 16px;
+            font-size: 20px;
+            border: none;
+             }
+        .navbar a{
+          margin-left: 100px;
+            text-decoration: none;
+             padding: 12px 16px;
+            color:white;
+        }
+             .dropbtn {
+  background-color: #15757B;
+   padding: 12px 16px;
+  color: white;
+ 
+  font-size: 20px;
+  border: none;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #53D3E4;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+
+
+.dropdown:hover .dropdown-content {display: block;}
+        .hero{
+            display:flex;
+            width: 1300px;
+            height:auto;
+            align-content: center;
+            justify-content: center;
+
+        }
+        .images{
+          display:flex;
+          flex-direction: row;
+          justify-content: space-between;
+        }
+        .image img{
+          display:flex;
+          border:3px solid black;
+          width:100px;
+          height:100px;
+          border-radius: 50px;
+        }
+        .picture-flex{
+          display:flex;
+          flex-direction: row;
+          justify-content: space-between;
+        
+        }
+        .picture{
+          display:flex;
+          background-color: white;
+          flex-direction:column;
+          position: relative;
+          width: 260px;
+          height: 370px;
+          border:2px solid black;
+          border-radius: 12px;
+           overflow: hidden;
+           align-items: center;
+        }
+        
+        
+
+        .picture .pc{
+          display:flex;
+          
+          width:270px;
+          height:250px;
+          padding:40px;
+          margin-top: 20px;
+        }
+
+        .pc{
+          position: relative;
+        }
+        
+        
+ .picture-grid{
+         display:grid;
+          grid-template-columns:repeat(3,1fr) ;
+          row-gap: 30px;
+          flex-direction: row;
+          justify-content: space-between;
+        
+        }
+        
+ 
+        .picture1{
+          display:flex;
+          background-color: white;
+          flex-direction:column;
+          position: relative;
+          width: 340px;
+          height: 530px;
+          border:2px solid black;
+          border-radius: 12px;
+           overflow: hidden;
+           align-items: center;
+            font-size: 30px;
+          /* left:30px; */
+          font-weight:bold;
+          line-height: 15px;
+          
+        }
+
+         .picture1 .pc{
+          display:flex;
+         
+          border:2px solid black;
+          width:150px;
+          height:150px;
+          padding:40px;
+          top: 30px;
+          margin-top: 20px;
+          border-radius: 12px;
+        }
+
+        .picture2{
+          display:flex;
+          background-color: white;
+          flex-direction:column;
+          position: relative;
+          width: 340px;
+          height: 550px; 
+          border-radius: 12px;
+           overflow: hidden;
+           align-items: center;
+            font-size: 24px;
+          font-weight:bold;
+          line-height: 25px;
+          
+        }
+
+         .picture2 .pc{
+          display:flex;
+          width:250px;
+          height:250px;
+          padding:40px;
+          margin-top: 20px;
+          border-radius: 12px;
+        }
+
+       
+        .btn{
+          font-size: 26px;
+          background-color: red;
+          width:180px;
+          height:60px;
+          color:white;
+          border: none;
+          border-radius:18px;
+          box-shadow:2px 2px 2px 2px grey;
+          font-weight: bolder;
+        }
+
+.stars {
+  
+  color: #ffc107;
+  margin-bottom: 0.5em;
+  font-size: 20px;
+}
+.vac{
+  display: flex;
+  flex-direction: row;
+  width:100%;
+  height:30vh;
+  background-image:linear-gradient(to right,blue,violet,red,orange,lightblue,#2CBBC3,#53D3E4);
+  color:black;
+  text-align: center;
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.message{
+  display:flex;
+  width:100%;
+  height:20vh;
+  font-size:42px ;
+  color:white;
+  background-color:#a5dee6 ;
+  text-align: center;
+  padding: 50px;
+}
+
+ .picture-flex3{
+          display:flex;
+          flex-direction: row;
+          justify-content: space-between;
+        
+        }
+        .picture3{
+          display:flex;
+          background-color: white;
+          flex-direction:column;
+          position: relative;
+          width: 260px;
+          height: 380px;
+          border:2px solid grey;
+          border-radius: 12px;
+           overflow: hidden;
+           align-items: center;
+           font-size: 20px;
+           line-height: 25px;
+           padding: 15px;
+        }
+         .picture3 .pc{
+          display:flex;
+          
+          width:150px;
+          height:150px;
+          border-radius: 50%;
+          /* padding:40px; */
+          margin-top: 10px;
+        }
+        .review{
+          display:flex;
+          flex-direction: row;
+          justify-content: space-between;
+          column-gap: 10px;
+         
+
+        }
+
+        .google{
+          position:relative;
+          top:0;
+        }
+
+        
+       
+.button-wrapper {
+  margin-bottom: 50px;
+}
+
+.view-button {
+  background-color: #00797c;
+  color: white;
+  font-size: 32px;
+  font-weight: bold;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  align-content: center;
+  justify-content: center;
+}
+
+.view-button:hover {
+  background-color: #006064;
+}
+
+.picture-grid4{
+          display:grid;
+          grid-template-columns:repeat(3,1fr) ;
+          row-gap: 30px;
+          flex-direction: row;
+          justify-content: space-between;
+        
+        }
+        
+ 
+        .picture4{
+          display:flex;
+          flex-direction: row;
+         
+          
+          position: relative;
+          width: 600px;
+          height: 250px;
+         
+          
+           overflow: hidden;
+           align-items: center;
+            font-size: 30px;
+          /* left:30px; */
+          font-weight:bold;
+          line-height: 15px;
+          row-gap: 80px;
+          column-gap: 80px;
+          
+          
+        }
+         .picture4 .pc{
+          display:flex;
+         position: relative;
+         
+          width:600px;
+          height:200px;
+         
+         
+          
+          
+        }
+        .overlay-text{
+          position:absolute;
+           line-height: 30px;
+          
+        }
+
+        .picture4 .ig{
+          display:flex;
+         position:absolute;
+         right:0;
+        
+          width:250px;
+          height:200px;
+          
+        }
+    .letter-color-1 {
+      color:blue;
+    }
+    .letter-color-2 {
+      color: red;
+    }
+    .letter-color-3 {
+      color:orange;
+    }
+    .letter-color-4 {
+      color: blue;
+    }
+    .letter-color-5 {
+      color: green;
+    }
+    .letter-color-6 {
+      color: red;
+    }
+    .letter-color-7 {
+      color:black;
+    }
+     
+   h1 {
+      text-align: center;
+      padding: 30px 0 10px;
+      font-size: 2rem;
+    }
+
+    .communities {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 20px;
+      flex-wrap: wrap;
+    }
+
+    .community-card {
+      background-color: white;
+      width: 500px;
+      display: flex;
+      align-items: center;
+      padding: 20px;
+      border: 2px solid #0073e6;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .community-logo {
+      margin-right: 20px;
+    }
+
+    .community-logo img {
+      max-width: 200px;
+    }
+
+    .community-content {
+      flex: 1;
+    }
+
+    .community-content h2 {
+      margin: 0;
+      font-size: 20px;
+    }
+
+    .read-more {
+      color: red;
+      font-weight: bold;
+      text-decoration:underline;
+      display: inline-block;
+      margin-top: 10px;
+    }
+
+    .faq-section {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.faq-section h2 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.faq {
+  margin-bottom: 25px;
+}
+
+.faq p {
+  margin: 0;
+  font-size: 22px;
+}
+
+.faq p strong {
+  display: block;
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.footer {
+  
+  background-color: #117b7d;
+  color: white;
+  /* padding: 40px 20px 0; */
+}
+
+.footer-container {
+ display:grid;
+  grid-template-columns: repeat(4,1fr);
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-around;
+  text-align: left;
+  gap: 20px;
+}
+
+.footer-column h4 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.footer-column .subscribe {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.footer-column .subscribe input {
+  padding: 8px;
+  width: 180px;
+  border-radius: 5px 0 0 5px;
+  border: none;
+  font-size: 14px;
+}
+
+.footer-column .subscribe button {
+  background-color: red;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 0 5px 5px 0;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.footer-column .note {
+  font-size: 13px;
+  margin-top: 10px;
+  color: #dff;
+}
+
+.social-icons {
+  margin-top: 10px;
+}
+
+.social-icons a {
+  
+  color: white;
+  margin-right: 10px;
+}
+
+.footer-banner {
+  
+  display: flex;
+  justify-content:center;
+   background-color: white;
+   width:600px;
+  gap: 40px;
+  padding: 20px;
+  margin-top: 30px;
+  border-radius: 15px 15px 0 0;
+}
+
+.banner-item {
+
+  display: flex;
+ 
+  border-radius: 18px;
+  color: black;
+  align-items: center;
+  width:300px;
+  height:150px;
+  gap: 10px;
+  font-size: 20px;
+}
+
+.banner-item i {
+  font-size: 28px;
+}
+
+.search{
+  width: 400px;
+  height:50px;
+  border:none;
+  border-radius: 18px;
+}
+     .gif-img{
+      width:80px;
+      height:100px;
+     }
+
+     th,td{
+      min-width:200px;
+      min-height:100px;
+      
+     }
+     th{
+      text-align: left;
+      color:red;
+      font-size: 26px;
+     }
+     .text-color{
+      color:black;
+     }
+
+     @media (max-width: 768px) {
+  body {
+    font-size: 18px;
+    padding: 30px;
+  }
+
+  .navbar, .picture-flex, .picture-flex3, .pets, .images, .picture-grid, .picture-grid4{
+    display:flex;
+    flex-direction: column;
+    row-gap: 40px;
+  }
+
+  /* .picture-grid, .picture-grid4{
+    grid-template-rows: repeat(1fr);
+    row-gap: 40px;
+  } */
+  .hero{
+    width:500px;
+    height:300px;
+  }
+
+   .message{
+    height:40vh;
+  }
+  .vac{
+    display: flex;
+    flex-direction: column;
+    width:400px;
+    height:150vh;
+  }
+}
+
+.toggle-container {
+      display: inline-flex;
+      background-color: white;
+      border-radius: 25px;
+      overflow: hidden;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+
+    .toggle-option {
+      padding: 10px 30px;
+      cursor: pointer;
+      font-weight: bold;
+      color: #000;
+      transition: 0.3s;
+    }
+
+    .active1 {
+      background-color: red;
+      color: white;
+      border-radius: 25px 0 0 25px;
+    }
+
+    .toggle-option:last-child.active {
+      border-radius: 0 25px 25px 0;
+    }
+
+    .navbar {
+ 
+  padding: 10px;
+}
+
+.navbar .nav-link {
+  color: rgb(12, 12, 12);
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+.navbar {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.5s ease;
+  
+}
+
+.navbar.hide {
+  opacity: 0;
+  transform: translateY(50px);
+}
+
+ .toggle-wrapper {
+      margin: 30px auto;
+    }
+
+    .toggle-btn {
+      padding: 10px 30px;
+      font-size: 20px;
+      border: none;
+      border-radius: 30px;
+      background-color: red;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .card-container {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      padding: 20px;
+    }
+
+    .card {
+      display:flex;
+          background-color: white;
+          flex-direction:column;
+          position: relative;
+          width: 340px;
+          height: 550px; 
+          border-radius: 12px;
+           overflow: hidden;
+           align-items: center;
+            font-size: 24px;
+          font-weight:bold;
+          line-height: 25px;
+    }
+
+    .card img {
+      display:flex;
+          width:250px;
+          height:250px;
+          padding:40px;
+          margin-top: 20px;
+          border-radius: 12px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    .card h3 {
+      font-size: 18px;
+      margin: 10px 0 5px;
+    }
+    .price {
+      color: red;
+      font-weight: bold;
+    }
+
+    .adopt-btn {
+      padding: 10px;
+      background-color: red;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      width: 50%;
+      height:40px;
+    }
+
+    .adopt-btn:hover {
+      background-color: #cc0000;
+    }
+
+        </style>
+</head>
+<body>
+   
+    <div class="header">
+        <div class="pets">
+          <div>
+          <img src="2.gif" class="gif-img">
+            <img src="text (1).gif"></div>
+            <div>
+            <input type="search" class="search" placeholder="Search..."/>
+            <i class="fa fa-map-marker" style="font-size: 26px;"></i>
+            <i class="fa fa-user-alt" style="font-size: 26px;"></i>
+            <i class="fa fa-shopping-cart" style="font-size: 26px;"></i></div>
+            </div>
+            <div class="navbar">
+                 <a href="home.html" class="active" class="nav-link">Home</a> 
+                 <div class="dropdown">
+  <button class="dropbtn">Dogs<i class="fa fa-caret-down" style="font-size:24px" ></i></button>
+  <div class="dropdown-content">
+   <table>
+    <tr>
+        <th>Food</th>
+         <th>Treats</th>
+          <th>Clothing</th>
+           <th>Groom</th>
+    </tr>
+    <tr>
+        <td>Dry Food</td>
+        <td>Biscuits</td>
+        <td>Coat</td>
+        <td>Shampoos</td>
+    </tr>
+    <tr>
+        <td>Wet Food</td>
+        <td>Dental Treats</td>
+        <td>Jacket</td>
+        <td>Wipes</td>
+    </tr>
+    <tr>
+        <td>Prescribed Food</td>
+        <td>Calcium Chew</td>
+        <td>T Shirt</td>
+        <td>Grooming Tool</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>Chicken Treat</td>
+        <td>Shirt</td>
+        <td></td>
+    </tr>
+
+</table>
+
+  </div>
+</div>                      
+                    <div class="dropdown">
+  <button class="dropbtn">Cats<i class="fa fa-caret-down" style="font-size:24px"></i></button>
+  <div class="dropdown-content">
+    <table>
+    <tr>
+        <th>Food</th>
+         <th>Treats</th>
+          <th>Toys</th>
+          
+    </tr>
+    <tr>
+        <td>Dry Food</td>
+        <td>Biscuits</td>
+        <td>Cat nip</td>
+        
+    </tr>
+    <tr>
+        <td>Wet Food</td>
+        <td>Dental Treats</td>
+        <td>Jacket</td>
+        <td>Interactive Toys</td>
+    </tr>
+    <tr>
+        <td>Prescribed Food</td>
+        <td>Calcium Chew</td>
+        <td>T Shirt</td>
+        <td>Teaser and Wonds</td>
+    </tr>
+   
+
+</table>
+
+  </div>
+</div>           
+                   <div class="dropdown">
+  <button class="dropbtn">Small Pets<i class="fa fa-caret-down" style="font-size:24px"></i></button>
+  <div class="dropdown-content">
+    <table>
+    <tr>
+        <th>Food</th>
+         <th>Small Pet Health</th>  
+    </tr>
+    <tr>
+        <td>Pellets and Hay</td>
+        <td>Supplements</td>
+    </tr>
+</table>
+  </div>
+</div>           
+<div class="dropdown">
+  <button class="dropbtn">Birds<i class="fa fa-caret-down" style="font-size:24px"></i></button>
+  <div class="dropdown-content">
+    <table>
+    <tr>
+        <th>Food</th>
+         <th>Bird Health</th>  
+    </tr>
+    <tr>
+        <td>Seed Mix</td>
+        <td>Supplements</td>
+    </tr>
+</table>
+  </div>
+</div>           
+<div class="dropdown">
+  <button class="dropbtn">Grooming<i class="fa fa-caret-down" style="font-size:24px"></i></button>
+  <div class="dropdown-content">
+     <table>
+    <tr>
+        <th>Grooming</th>
+        
+    </tr>
+    <tr>
+        <td>Shampoo And Conditioner<br>
+        Skin And Coat care<br>
+        Wipes<br>
+        Groomin Tools<br>
+        Perfume<br></td>
+    </tr>
+</table>
+  </div>
+</div>           
+<div class="dropdown">
+  <button class="dropbtn">Vets<i class="fa fa-caret-down" style="font-size:24px"></i></button>
+  <div class="dropdown-content">
+   <table>
+    <tr>
+        <th>Vet consultant<br>
+        Vet Service<br>
+        E-Pharmacy</th>
+        
+    </tr>
+    </table>
+  </div>
+</div>           
+                    <a href="contact.html"  class="nav-link" style="color:white;">Contact Us</a>
+                   
+                   </div>
+                   </div>
+
+        <img src="Dog/1.jpg" class="hero"><br><br>
+
+
+        <div class="images">
+          <div class="image" ><a href="dog.html" class="nav-link"><img src="Dog/dog1.jpg"></a></div>
+           <div class="image"><a href="cat.html" class="nav-link"><img src="Cat/1.jpg"></a></div>
+            <div class="image"><a href="birds.html" class="nav-link"><img src="Birds/images.jpg"></a></div>
+             <div class="image"><a href="small.html"><img src="Small/15.jpg"></a></div>
+              <div class="image"><a href="vet.html"><img src="Vet/vet1.jpg"></a></div>
+               <div class="image"><a href="groom.html"><img src="Groom/4.jpg"></a></div>
+               </div><br><br>
+               
+
+              
+                <center><h1>Complete Care for your Dog</h1></center>
+               <div class="picture-flex">
+                <div class="picture"><div class="half-circle">20% OFF</div><img src="Dog/31.jpg" class="pc">
+                 <div class="card-trapezium">
+                  <h1>Dog Food</h1>
+              </div></div>
+                <div class="picture"><div class="half-circle">20% OFF</div><img src="Dog/33.jpg" class="pc">
+              <div class="card-trapezium">
+                  <h1>Dog Treat</h1>
+              </div></div>
+                <div class="picture"><div class="half-circle">20% OFF</div><img src="Cat/10.jpg" class="pc">
+              <div class="card-trapezium">
+                  <h1>Dog Toy</h1>
+              </div></div>
+                <div class="picture"><div class="half-circle">20% OFF</div><img src="Vet/4.jpg" class="pc">
+              <div class="card-trapezium">
+                  <h1>Shampoo</h1>
+              </div></div>
+                </div><br><br><br>
+
+
+                 
+                <center><h1>Shop Our Top Selling Favourites</h1></center>
+               <div class="picture-grid">
+                <div class="picture1"><img src="Cat/11.jpg" class="pc"><br><br><br><br>
+             
+                 <div class="rating">
+                         <div class="stars">
+                   <i class="fas fa-star"></i><Span class="text-color">4.5</Span>
+                </div></div>
+                      Pet Toy
+                     <p style="color: red;"> Rs.850</p>
+                      <button type="button" class="btn">Add to Cart</button>
+              </div>
+                    <div class="picture1"><img src="Dog/5.jpg" class="pc"><br><br><br><br>
+                   
+                     <div class="rating">
+                         <div class="stars">
+                   <i class="fas fa-star"></i><Span class="text-color">4.5</Span>
+                </div></div>
+                      Dog Hoodie
+                      <p style="color: red;"> Rs.1000</p>
+                      <button type="button" class="btn">Add to Cart</button>
+                    </div>
+                
+                 <div class="picture1"><img src="Dog/21.jpg" class="pc"><br><br><br><br>
+                         <div class="rating">
+                         <div class="stars">
+                   <i class="fas fa-star"></i><Span class="text-color">4.5</Span>
+                </div></div>
+                Pet Sofa
+                      <p style="color: red;"> Rs.900</p>
+                      <button type="button" class="btn">Add to Cart</button>
+                 
+                </div>
+
+
+                
+                <div class="picture1"><img src="Small/5.jpg" class="pc"><br><br><br><br>
+             
+                 <div class="rating">
+                         <div class="stars">
+                   <i class="fas fa-star"></i><Span class="text-color">4.5</Span>
+                </div></div>
+                      Shrew ood
+                     <p style="color: red;"> Rs.850</p>
+                      <button type="button" class="btn">Add to Cart</button>
+              </div>
+                    <div class="picture1"><img src="Groom/2.jpg" class="pc"><br><br><br><br>
+                   
+                      <div class="rating">
+                         <div class="stars">
+                   <i class="fas fa-star"></i><Span class="text-color">4.5</Span>
+                </div></div>
+                
+                     Grooming pack
+                      <p style="color: red;"> Rs.1000</p>
+                      <button type="button" class="btn">Add to Cart</button>
+                    </div>
+                
+                 <div class="picture1"><img src="Dog/17.jpg" class="pc"><br><br><br><br>
+                  <div class="rating">
+                         <div class="stars">
+                   <i class="fas fa-star"></i><Span class="text-color">4.5</Span>
+                </div></div>
+               Dog Leash
+                      <p style="color: red;"> Rs.900</p>
+                      <button type="button" class="btn">Add to Cart</button>
+                </div> 
+                </div><br><br>
+
+                <div class="vac">
+                  <img src="1.gif">
+                  Free vaccination For New Born Pets
+                   <img src="1.gif">
+                   </div>
+
+                   <center><div class="message">
+                    Want to add New Member To your Family?
+                    </div></center><br><br>
+
+
+                    <!-- <div class="gallery" id="imageGallery">
+   <div class="picture-grid">
+                <div class="picture2"><img  id="localImage" src="puppy.jpeg" class="pc">
+                      1 Month Labrador dog
+                     <p style="color: red;"> Rs.16,000</p>
+                      <button type="button" class="btn">Adopt Me</button>
+              </div>
+                    <div class="picture2"><img src=" dog2.jpeg" class="pc">
+                   
+                      1 Month Labrador<br> Brown and White Dog
+                      <p style="color: red;"> Rs.19,000</p>
+                      <button type="button" class="btn">Adopt Me</button>
+                    </div>
+                
+                 <div class="picture2"><img src="puppy2.jpeg" class="pc">
+                     
+            Smooth pug dog
+                      <p style="color: red;"> Rs.900</p>
+                      <button type="button" class="btn">Adopt Me</button>
+                 
+                </div>
+
+
+                
+                <div class="picture2"><img src="dog1.jpeg" class="pc">
+             
+                      Pomeranian Girl <br> Black & White Dog
+                     <p style="color: red;"> Rs.10,000</p>
+                      <button type="button" class="btn">Adopt Me</button>
+              </div>
+                    <div class="picture2"><img src="dog3.jpeg" class="pc">
+                                 
+                    Brown Zidzoo <br>3 months Dog
+                      <p style="color: red;"> Rs.11,000</p>
+                      <button type="button" class="btn">Adopt Me</button>
+                    </div>
+                
+                 <div class="picture2"><img src="puppy1.jpeg" class="pc">
+                      Pomeranian Boy <br>Full Black & White Dog
+                      <p style="color: red;"> Rs.12,000</p>
+                      <button type="button" class="btn">Adopt Me</button>
+                </div> 
+                </div><br><br>
+
+  </div> -->
+
+  <center><div class="toggle-wrapper">
+    <button class="toggle-btn" onclick="toggleCards()">Dog</button>
+  </div></center>
+
+  <div class="card-container" id="cards">
+    <!-- Cards will be inserted by JavaScript -->
+  </div>
+
+
+
+                  
+<!-- <center><div class="toggle-container">
+    <div class="toggle-option active" onclick="setToggle(this)">Dog</div>
+    <div class="toggle-option" onclick="setToggle(this)">Cat</div>
+  </div></center><br><br> -->
+
+        
+
+          
+
+
+
+                 <!-- <div class="picture-grid">
+                <div class="picture2"><img src="Cat/1.jpg" class="pc">
+                      Coffee Brown<br>8 Month Kitty
+                     <p style="color: red;"> Rs.6,000</p>
+                      <button type="button" class="btn">Adopt Me</button>
+              </div>
+                    <div class="picture2"><img src="Cat/10.jpg" class="pc">
+                   
+                     Milky white<br> 6 months kitty
+                      <p style="color: red;"> Rs.12,000</p>
+                      <button type="button" class="btn">Adopt Me</button>
+                    </div>
+                
+                 <div class="picture2"><img src="Cat/d8.jpg" class="pc">
+                     
+            Mix of Brown & White 2 months
+                      <p style="color: red;"> Rs.900</p>
+                      <button type="button" class="btn">Adopt Me</button>
+                 
+                </div>
+
+
+                
+                <div class="picture2"><img src="kitten.jpeg" class="pc">
+             
+                     Persian Gray <br> 2 years cat
+                     <p style="color: red;"> Rs.10,000</p>
+                      <button type="button" class="btn">Adopt Me</button>
+              </div>
+                    <div class="picture2"><img src="kitten1.jpeg" class="pc">
+                                 
+                   Full Black Persian <br>3 Years cat
+                      <p style="color: red;"> Rs.11,000</p>
+                      <button type="button" class="btn">Adopt Me</button>
+                    </div>
+                
+                 <div class="picture2"><img src="Cat/d12.jpg" class="pc">
+                     Milky Brown <br>Persian 2 years cat
+                      <p style="color: red;"> Rs.12,000</p>
+                      <button type="button" class="btn">Adopt Me</button>
+                </div> 
+                </div><br><br>
+ -->
+
+                
+                 <div class="review">
+                 <div  class="google"><h1>  <p>
+      <span class="letter-color-1">G</span>
+      <span class="letter-color-2">o</span>
+      <span class="letter-color-3">o</span>
+      <span class="letter-color-4">g</span>
+      <span class="letter-color-5">l</span>
+      <span class="letter-color-6">e</span> Reviews
+    </p></h1><div class="stars">
+                   <span class="letter-color-7">4.8</span>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+
+                </div></div>
+               
+                   
+               <div> <button class="view-button">Review Us on Google</button></div></div>
+                <br><br>
+
+
+
+                <div class="picture-flex3">
+
+                <div class="picture3">
+                   <div class="stars">
+                    <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        Its very good
+                      <img src="cus1.jpeg" class="pc">
+                      
+                        <h2>Salima</h2>
+                        1 Day ago
+              </div>
+                <div class="picture3">
+                 
+                   <div class="stars">
+                    <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i></div>
+                            The Range of pet Products Are Incredible
+                  <img src="cus2.jpeg" class="pc">
+             
+                  <h2>Neha</h2>
+                  4 Days ago
+              </div>
+                <div class="picture3">
+                 
+                   <div class="stars">
+                    <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i></div>
+                            I Had Amazing Experience with Buffy Pets
+                  <img src="cus3.jpeg" class="pc">
+              
+                  <h2>Megna</h2>
+                  5 Days ago
+
+              </div>
+                <div class="picture3">
+                 
+                   <div class="stars">
+                    <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i> </div>
+                            Reasonable Price And Good Products
+                 <img src="cus4.jpeg" class="pc">
+              
+                  <h2>Jhon</h2>
+                  4 Days ago
+              </div>
+                </div><br><br><br>
+
+                <center><h1>Health Tips by Experts</h1></center>
+          <div class="picture-grid4">
+            <div>
+                <div class="picture4">
+                  <img src="blue.jpeg" class="pc">
+                  <div class="overlay-text">
+                     Understanding <br>Castration<br> in Pets
+                   </div>
+                    
+                    
+                    <img src="Dog/35.jpg" class="ig">
+
+               </div>  
+               <h2><strong>Understanding Castration in Pets</strong></h2><br>    
+              </div>
+                    <div>
+                    <div class="picture4">
+                      <img src=" blue.jpeg" class="pc">
+                   <div class="overlay-text">
+                      Multivitamins<br> for <br>Pets
+                      </div>
+                      <img src="Dog/36.jpg" class="ig">
+                    </div>
+                     <h2><strong> Multivitamins for Pets</strong></h2>
+
+                  </div>
+
+                    </div>
+                     
+       <center>              
+    <div class="button-wrapper">
+      <button class="view-button">View More</button>
+    </div>
+    </center>
+    
+    <center><h1>Explore Our Communities</h1></center>
+   <div class="communities">
+  
+    <div class="community-card">
+      <div class="community-logo">
+        <img src="text (1).gif" alt="Buffy Pets Logo">
+      </div>
+      <div class="community-content">
+        <p>Building Information & Communication Of Pet Parents & animal Lovers Passionate …</p>
+        <a href="#" class="read-more">Read More</a>
+      </div>
+    </div>
+
+   
+    <div class="community-card">
+      <div class="community-logo">
+        <img src="Dog/37.jpg" alt="Families Logo">
+      </div>
+      <div class="community-content">
+        <p>Family Beagan is your safe haven for all pet information, dissuctions and content …</p>
+        <a href="#" class="read-more">Read More</a>
+      </div>
+    </div>
+  </div>
+
+
+  <section class="faq-section">
+    <h2>FAQs</h2>
+
+    <div class="faq">
+      <p><strong>1. Can I find all the pet supplies I need at Buffy Pet Shop near me?</strong><br>
+      Yes, just search with a pet shop near me to locate Buffy and look for your preferred pet products.
+      We offer a complete range of pet supplies, including pet food, pet toys, pet beds, pet accessories, and pet grooming supplies.</p>
+    </div>
+
+    <div class="faq">
+      <p><strong>2. What services are available at the Buffy pet store near me?</strong><br>
+      Buffy pet stores provide expert vet consultations, professional pet grooming, access to our pet pharmacy, and personalized advice on pet care, pet products, and nutrition for your furry friends.</p>
+    </div>
+
+    <div class="faq">
+      <p><strong>3. How can I ensure I’m buying the best pet food online at Buffy Pets?</strong><br>
+      Buffy’s online pet store features top brands like Pedigree, Royal Canin, Whiskas, and Sheba, helping you choose high-quality, nutritious pet food online based on your pet’s needs.</p>
+    </div>
+
+    <div class="faq">
+      <p><strong>4. Are there any benefits to visiting a Buffy pet shop in person?</strong><br>
+      Yes, visiting our pet store lets you explore products firsthand, attend in-store events, get expert advice, and access services like vet consultations and pet spa treatments.</p>
+    </div>
+
+    <div class="faq">
+      <p><strong>5. How do I find the nearest Buffy pet store to me?</strong><br>
+      You can locate the nearest Buffy pet store easily by using our store locator on the Buffy website or contacting our customer support.</p>
+    </div>
+  </section>       
+       
+      
+  
+ <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">FAQs</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Track your order</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Service</h4>
+      <ul>
+        <li><a href="#">Pet Grooming</a></li>
+        <li><a href="#">Vet Consultation</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="#">Happy Pets</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Get in Touch for Offers</h4>
+      <div class="subscribe">
+        <input type="email" placeholder="Enter your mail id">
+        <button>Subscribe</button>
+      </div>
+      <p><strong>Reach us :</strong> support@buffy.com</p>
+      <p class="note">
+        Join our Zigly community and be the <br>
+        first to know about exciting updates, <br>
+        services, and expert advice on caring <br>
+        for your furry friends
+      </p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook fa-2x"></i></a>
+        <a href="#"><i class="fab fa-youtube fa-2x"></i></a>
+        <a href="#"><i class="fab fa-instagram fa-2x"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-banner">
+    <div class="banner-item">
+      <i class="fas fa-truck"></i>
+      <div><strong>Free Shipping</strong><br>on order all above 700</div>
+    </div>
+    <div class="banner-item">
+      <i class="fa fa-truck"></i>
+      <div><strong>Easy Return</strong><br>Policy</div>
+    </div>
+  </div>
+</footer>
+
+
+ <script>
+
+    document.querySelectorAll('.nav-link').forEach(link => {
+  link.addEventListener('click', function (e) {
+    e.preventDefault(); 
+
+    const targetUrl = this.href;
+    const pageContent = document.querySelector('.navbar');
+
+  
+    pageContent.classList.add('hide');
+
+  
+    setTimeout(() => {
+      window.location.href = targetUrl;
+    }, 500);
+  });
+});
+
+
+window.addEventListener('DOMContentLoaded', () => {
+  const content = document.querySelector('.navbar');
+  content.classList.remove('hide'); 
+});
+
+    function setToggle(selected) {
+      const options = document.querySelectorAll('.toggle-option');
+      options.forEach(option => option.classList.remove('active1'));
+      selected.classList.add('active1');
+    }
+
+
+
+   let isDog = true;
+
+    const dogData = [
+      {
+        title: '1 Month Labrador Dog',
+        price: '16,000',
+        img: 'http://placedog.net/400/300?id=1'
+      },
+      {
+        title: '1 Month Labrador Brown And White Dog',
+        price: '19,000',
+        img: 'http://placedog.net/400/300?id=2'
+      },
+      {
+        title: '3 Month Pug Dog',
+        price: '18,000',
+        img: 'http://placedog.net/400/300?id=3'
+      },
+      {
+        title: '3 Month Pug Dog',
+        price: '18,000',
+        img: 'http://placedog.net/400/300?id=4'
+      },
+      {
+        title: '3 Month Pug Dog',
+        price: '18,000',
+        img: 'http://placedog.net/400/300?id=3'
+      },
+      {
+        title: '3 Month Pug Dog',
+        price: '18,000',
+        img: 'http://placedog.net/400/300?id=6'
+      }
+    ];
+
+    const catData = [
+      {
+        title: '2 Month Persian Cat',
+        price: '14,000',
+        img: 'https://images.unsplash.com/photo-1592194996308-7b43878e84a6?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        title: '1 Month Kitten White & Gray',
+        price: '13,000',
+        img: 'https://images.unsplash.com/photo-1555685812-4b943f1cb0eb?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        title: '3 Month Tabby Cat',
+        price: '15,000',
+        img: 'https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        title: '2 Month Persian Cat',
+        price: '14,000',
+        img: 'https://images.unsplash.com/photo-1592194996308-7b43878e84a6?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        title: '1 Month Kitten White & Gray',
+        price: '13,000',
+        img: 'https://images.unsplash.com/photo-1555685812-4b943f1cb0eb?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        title: '3 Month Tabby Cat',
+        price: '15,000',
+        img: 'https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=800&q=80'
+      }
+    ];
+
+    function loadCards(data) {
+      const container = document.getElementById('cards');
+      container.innerHTML = '';
+      data.forEach(item => {
+        container.innerHTML += `
+          <div class="card">
+            <img src="${item.img}" alt="${item.title}">
+            <h3>${item.title}</h3>
+            <p class="price">Rs. ${item.price}</p>
+            <button class="adopt-btn">Adopt Me</button>
+          </div>
+        `;
+      });
+    }
+
+    function toggleCards() {
+      const btn = document.querySelector('.toggle-btn');
+      isDog = !isDog;
+      if (isDog) {
+        loadCards(dogData);
+        btn.textContent = 'Dog';
+        document.body.style.backgroundColor = '#60dafc';
+      } else {
+        loadCards(catData);
+        btn.textContent = 'Cat';
+        document.body.style.backgroundColor = '#ffdde1';
+      }
+    }
+
+    // Load initial dog cards
+    loadCards(dogData);
+
+  </script>
+</body>
+</html>

@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Buffy Pets</title>
+  <link rel="stylesheet" href="styles.css" />
+   <link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <style>
+    body{
+            background-color: #d3e9ec;
+            font-family: 'Poppins';
+        }
+        .pets{
+            display:flex;
+            flex-direction: row;
+            justify-content: space-between;
+            position: relative;
+        }
+        .navbar{
+            display:flex;
+           
+            flex-direction:row;
+            background-color: #15757B;
+            justify-content: space-between;
+            padding: 16px;
+            font-size: 20px;
+            border: none;
+             }
+        a{
+          margin-left: 100px;
+            text-decoration: none;
+             padding: 12px 16px;
+            color:white;
+        }
+             .dropbtn {
+  background-color: #15757B;
+   padding: 12px 16px;
+  color: white;
+ 
+  font-size: 20px;
+  border: none;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #53D3E4;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+
+
+.dropdown:hover .dropdown-content {display: block;}
+        .hero{
+            display:flex;
+            width: 1300px;
+            height:auto;
+            align-content: center;
+            justify-content: center;
+
+        }
+        .images{
+          display:flex;
+          flex-direction: row;
+          justify-content: space-between;
+        }
+        .image img{
+          display:flex;
+          border:3px solid black;
+          width:100px;
+          height:100px;
+          border-radius: 50px;
+        }
+        .picture-flex{
+          display:flex;
+          flex-direction: row;
+          justify-content: space-between;
+        
+        }
+        .picture{
+          display:flex;
+          background-color: white;
+          flex-direction:column;
+          position: relative;
+          width: 280px;
+          height: 70px;
+          border:1px solid black;
+          border-radius: 12px;
+           overflow: hidden;
+           text-align: center;
+        }
+        .picture .pc{
+          display:flex;
+          position: absolute;
+          left:0;
+          width:70px;
+          height:70px;
+          padding:5px;
+         
+        }
+
+ .footer {
+  
+  background-color: #15757B;
+  color: white;
+  /* padding: 40px 20px 0; */
+}
+
+.footer-container {
+ display:grid;
+  grid-template-columns: repeat(4,1fr);
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-around;
+  text-align: left;
+  gap: 20px;
+}
+
+.footer-column h4 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.footer-column .subscribe {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.footer-column .subscribe input {
+  padding: 8px;
+  width: 180px;
+  border-radius: 5px 0 0 5px;
+  border: none;
+  font-size: 14px;
+}
+
+.footer-column .subscribe button {
+  background-color: red;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 0 5px 5px 0;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.footer-column .note {
+  font-size: 13px;
+  margin-top: 10px;
+  color: #dff;
+}
+
+.social-icons {
+  margin-top: 10px;
+}
+
+.social-icons a {
+  
+  color: white;
+  margin-right: 10px;
+}
+
+.footer-banner {
+  
+  display: flex;
+  justify-content:center;
+   background-color: white;
+   width:600px;
+  gap: 40px;
+  padding: 20px;
+  margin-top: 30px;
+  border-radius: 15px 15px 0 0;
+}
+
+.banner-item {
+
+  display: flex;
+  background-color: white;
+  color: black;
+  align-items: center;
+  width:300px;
+  height:150px;
+  gap: 10px;
+  font-size: 20px;
+}
+
+.banner-item i {
+  font-size: 28px;
+}
+
+.search{
+  width: 400px;
+  height:50px;
+  border:none;
+  border-radius: 18px;
+}
+     .gif-img{
+      width:80px;
+      height:100px;
+     }
+
+     th,td{
+      min-width:200px;
+      min-height:100px;
+      
+     }
+     th{
+      text-align: left;
+      color:red;
+      font-size: 26px;
+     }
+     .text-color{
+      color:black;
+     }
+
+     @media (max-width: 768px) {
+  body {
+    font-size: 18px;
+    padding: 30px;
+  }
+
+  .navbar, .picture-flex, .picture-flex3, .pets, .images, .picture-grid, .picture-grid4{
+    display:flex;
+    flex-direction: column;
+    row-gap: 40px;
+  }
+.footer-container{
+  display: flex;
+  flex-direction: column;
+}
+  /* .picture-grid, .picture-grid4{
+    grid-template-rows: repeat(1fr);
+    row-gap: 40px;
+  } */
+  .hero{
+    width:500px;
+    height:300px;
+  }
+}
+
+
+.hero {
+  position: relative;
+ display: flex;
+ flex-direction: column;
+  text-align: center;
+  padding: 80px 20px 120px;
+  color: #000;
+}
+
+.hero .bg{
+    position: relative;
+}
+.hero-text{
+    position: absolute;
+    left:300px;
+    
+}
+.hero h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.bg{
+    display:flex;
+    width:100%;
+    height:60vh;
+}
+.dog-img {
+  position: absolute;
+  left: 0;
+  bottom: 150px;
+  width: 300px;
+  height:60vh;
+}
+
+.cat-img {
+  position: absolute;
+  right: 0;
+  bottom: 150px;
+  width: 280px;
+  height:60vh;
+
+}
+
+.about {
+  background-color: #fff;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.about h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.about p {
+  font-size: 1.2rem;
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.7;
+}
+
+.vision-section {
+      background-color: #c9e6ed;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+     .heart-icon {
+      font-size: 40px;
+      color: red;
+      margin-bottom: 20px;
+    }
+
+    .vision-title {
+      font-size: 26px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      color: #000;
+    }
+
+    .vision-text {
+      font-size: 26px;
+      color: #222;
+      line-height: 1.6;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .sub-section {
+      background: #fff;
+      text-align: center;
+      padding: 40px 20px;
+    }
+.sub-section h2 {
+      font-size: 26px;
+      font-weight: bold;
+      color: #000;
+    }
+
+     .card-section {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+      padding: 60px 20px 100px;
+      text-align: center;
+    }
+
+    .card {
+      width: 350px;
+      max-width: 90vw;
+      height: 80vh;
+    }
+
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .card-title {
+      margin-top: 20px;
+      font-size: 26px;
+      font-weight: 700;
+      color: #000;
+    }
+
+    .card-desc {
+      margin-top: 10px;
+      font-size: 22px;
+      color: #222;
+      line-height: 1.5;
+    }
+
+    h1{
+        font-size: 2rem;
+        font-weight: bold;
+    }
+   
+
+    @media (max-width: 768px) {
+      .card-section {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+
+    .footer {
+  
+  background-color: #15757B;
+  color: white;
+  /* padding: 40px 20px 0; */
+}
+
+.footer-container {
+ display:grid;
+  grid-template-columns: repeat(4,1fr);
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-around;
+  text-align: left;
+  gap: 20px;
+}
+
+.footer-column h4 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.footer-column .subscribe {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.footer-column .subscribe input {
+  padding: 8px;
+  width: 180px;
+  border-radius: 5px 0 0 5px;
+  border: none;
+  font-size: 14px;
+}
+
+.footer-column .subscribe button {
+  background-color: red;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 0 5px 5px 0;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.footer-column .note {
+  font-size: 13px;
+  margin-top: 10px;
+  color: #dff;
+}
+
+.social-icons {
+  margin-top: 10px;
+}
+
+.social-icons a {
+  
+  color: white;
+  margin-right: 10px;
+}
+
+.footer-banner {
+  
+  display: flex;
+  justify-content:center;
+   background-color: white;
+   width:600px;
+  gap: 40px;
+  padding: 20px;
+  margin-top: 30px;
+  border-radius: 15px 15px 0 0;
+}
+
+.banner-item {
+
+  display: flex;
+  background-color: white;
+  color: black;
+  align-items: center;
+  width:300px;
+  height:150px;
+  gap: 10px;
+  font-size: 20px;
+}
+
+.banner-item i {
+  font-size: 28px;
+}
+
+.search{
+  width: 400px;
+  height:50px;
+  border:none;
+  border-radius: 18px;
+}
+
+.navbar {
+ 
+  padding: 10px;
+}
+
+.navbar .nav-link {
+  color: rgb(12, 12, 12);
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+.navbar {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.5s ease;
+  
+}
+
+.navbar.hide {
+  opacity: 0;
+  transform: translateY(50px);
+}
+    </style>
+</head>
+<body>
+
+
+     <div class="header">
+        <div class="pets">
+          <div>
+          <img src="2.gif" class="gif-img">
+            <img src="text (1).gif"></div>
+            <div>
+            <input type="search" class="search" placeholder="Search..."/>
+            <i class="fa fa-map-marker" style="font-size: 26px;"></i>
+            <i class="fa fa-user-alt" style="font-size: 26px;"></i>
+            <i class="fa fa-shopping-cart" style="font-size: 26px;"></i></div>
+            </div>
+            <div class="navbar">
+                 <a href="home.html" class="active" class="nav-link">Home</a> 
+                 <div class="dropdown">
+  <button class="dropbtn">Dogs<i class="fa fa-caret-down" style="font-size:24px" ></i></button>
+  <div class="dropdown-content">
+   <table>
+    <tr>
+        <th>Food</th>
+         <th>Treats</th>
+          <th>Clothing</th>
+           <th>Groom</th>
+    </tr>
+    <tr>
+        <td>Dry Food</td>
+        <td>Biscuits</td>
+        <td>Coat</td>
+        <td>Shampoos</td>
+    </tr>
+    <tr>
+        <td>Wet Food</td>
+        <td>Dental Treats</td>
+        <td>Jacket</td>
+        <td>Wipes</td>
+    </tr>
+    <tr>
+        <td>Prescribed Food</td>
+        <td>Calcium Chew</td>
+        <td>T Shirt</td>
+        <td>Grooming Tool</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>Chicken Treat</td>
+        <td>Shirt</td>
+        <td></td>
+    </tr>
+
+</table>
+
+  </div>
+</div>                      
+                    <div class="dropdown">
+  <button class="dropbtn">Cats<i class="fa fa-caret-down" style="font-size:24px"></i></button>
+  <div class="dropdown-content">
+    <table>
+    <tr>
+        <th>Food</th>
+         <th>Treats</th>
+          <th>Toys</th>
+          
+    </tr>
+    <tr>
+        <td>Dry Food</td>
+        <td>Biscuits</td>
+        <td>Cat nip</td>
+        
+    </tr>
+    <tr>
+        <td>Wet Food</td>
+        <td>Dental Treats</td>
+        <td>Jacket</td>
+        <td>Interactive Toys</td>
+    </tr>
+    <tr>
+        <td>Prescribed Food</td>
+        <td>Calcium Chew</td>
+        <td>T Shirt</td>
+        <td>Teaser and Wonds</td>
+    </tr>
+   
+
+</table>
+
+  </div>
+</div>           
+                   <div class="dropdown">
+  <button class="dropbtn">Small Pets<i class="fa fa-caret-down" style="font-size:24px"></i></button>
+  <div class="dropdown-content">
+    <table>
+    <tr>
+        <th>Food</th>
+         <th>Small Pet Health</th>  
+    </tr>
+    <tr>
+        <td>Pellets and Hay</td>
+        <td>Supplements</td>
+    </tr>
+</table>
+  </div>
+</div>           
+<div class="dropdown">
+  <button class="dropbtn">Birds<i class="fa fa-caret-down" style="font-size:24px"></i></button>
+  <div class="dropdown-content">
+    <table>
+    <tr>
+        <th>Food</th>
+         <th>Bird Health</th>  
+    </tr>
+    <tr>
+        <td>Seed Mix</td>
+        <td>Supplements</td>
+    </tr>
+</table>
+  </div>
+</div>           
+<div class="dropdown">
+  <button class="dropbtn">Grooming<i class="fa fa-caret-down" style="font-size:24px"></i></button>
+  <div class="dropdown-content">
+     <table>
+    <tr>
+        <th>Grooming</th>
+        
+    </tr>
+    <tr>
+        <td>Shampoo And Conditioner<br>
+        Skin And Coat care<br>
+        Wipes<br>
+        Groomin Tools<br>
+        Perfume<br></td>
+    </tr>
+</table>
+  </div>
+</div>           
+<div class="dropdown">
+  <button class="dropbtn">Vets<i class="fa fa-caret-down" style="font-size:24px"></i></button>
+  <div class="dropdown-content">
+   <table>
+    <tr>
+        <th>Vet consultant<br>
+        Vet Service<br>
+        E-Pharmacy</th>
+        
+    </tr>
+    </table>
+  </div>
+</div>           
+                    <a href="contact.html"  class="nav-link">Contact Us</a>
+                   
+                   </div>
+                   </div><br><br>
+
+  <section class="hero">
+    <div>
+    <img src="bg1.jpg" alt="background-flex" class="bg"/>
+    <img src="2.gif" alt="Cute Dog" class="dog-img" />
+    <img src="6kb.gif" alt="Cute Cat" class="cat-img" />
+    </div>
+    <div class="hero-text">
+      <h1>Making Pet Parenting Pretty Amazing</h1>
+      <p>You know what’s our favorite jam?<br>
+      Your pet’s happiness. And ultimately yours.</p>
+    </div>
+  </section>
+
+  <section class="about">
+    <h2><u><b>About Buffy Pets</b></u></h2>
+    <p>
+      From grooming and pampering to helping you buy the best products for your pets,
+      consider Buffy as your one-stop destination for all-things-pets. We
+      understand what a pet parent truly wants to have their pets lead a life
+      brimming with health and happiness and are passionate about making that possible.
+    </p>
+  </section>
+
+  <section class="vision-section">
+    <div class="heart-icon">❤️</div>
+    <div class="vision-title">The Vision that Keeps Us Going</div>
+    <div class="vision-text">
+      To build India’s largest pet care ecosystem<br>
+      by providing pet families with compassionate, reliable and competent pet care.
+    </div>
+  </section>
+
+  
+    
+<center><h2>What are We Aiming to Accomplish?</h2></center>
+     <section class="card-section">
+        
+    <div class="card">
+      <img src="Vet/2.jpg" alt="Expert Partner"/>
+      <div class="card-title">For Expert<br>Partner</div>
+      <div class="card-desc">
+        To recognise and value our expert partners for their contribution in building and strengthening the pet care ecosystem
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="Dog/36.jpg"/>
+      <div class="card-title">For Independent<br>Caregivers</div>
+      <div class="card-desc">
+        To provide steady and equitable income opportunities to pet lovers who choose to transform their passion into profession
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="Vet/3.jpg" alt="Pet Families"/>
+      <div class="card-title">For Pet<br>Families</div>
+      <div class="card-desc">
+        To provide easy access to reliable, standardised and quality pet care that enhances the joy of pet parenting.
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">FAQs</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Track your order</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Service</h4>
+      <ul>
+        <li><a href="#">Pet Grooming</a></li>
+        <li><a href="#">Vet Consultation</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="#">Happy Pets</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Get in Touch for Offers</h4>
+      <div class="subscribe">
+        <input type="email" placeholder="Enter your mail id">
+        <button>Subscribe</button>
+      </div>
+      <p><strong>Reach us :</strong> support@buffy.com</p>
+      <p class="note">
+        Join our Zigly community and be the <br>
+        first to know about exciting updates, <br>
+        services, and expert advice on caring <br>
+        for your furry friends
+      </p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook fa-2x"></i></a>
+        <a href="#"><i class="fab fa-youtube fa-2x"></i></a>
+        <a href="#"><i class="fab fa-instagram fa-2x"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-banner">
+    <div class="banner-item">
+      <i class="fas fa-truck"></i>
+      <div><strong>Free Shipping</strong><br>on order all above 700</div>
+    </div>
+    <div class="banner-item">
+      <i class="fa fa-truck"></i>
+      <div><strong>Easy Return</strong><br>Policy</div>
+    </div>
+  </div>
+</footer>
+<script>
+    document.querySelectorAll('.nav-link').forEach(link => {
+  link.addEventListener('click', function (e) {
+    e.preventDefault(); 
+
+    const targetUrl = this.href;
+    const pageContent = document.querySelector('.navbar');
+
+  
+    pageContent.classList.add('hide');
+
+  
+    setTimeout(() => {
+      window.location.href = targetUrl;
+    }, 500);
+  });
+});
+
+
+window.addEventListener('DOMContentLoaded', () => {
+  const content = document.querySelector('.navbar');
+  content.classList.remove('hide'); 
+});
+</script>
+ 
+</body>
+</html>
